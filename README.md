@@ -64,6 +64,7 @@ flowchart LR
 ### Option A — Development Mode (Recommended)
 
 ```bash
+cd ~
 git clone https://github.com/Faisal-NZ2/clauseguard-oss.git
 cd clauseguard-oss
 npm install

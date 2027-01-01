@@ -15,3 +15,10 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 Upgrade reminders emitted by this project's installed Next.js CLI during `next dev` or `next build` are part of the `experimental.agentUpgrade` workflow. Follow these reminders' instructions while respecting user instructions declining upgrades.
 
 <!-- END:nextjs-agent-upgrade -->
+
+## Pre-Flight Security & Isolation (`safeship-mcp`)
+
+Before running `git push` or any deployment:
+1. Call `generate_safe_checklist` on the project directory.
+2. Call `verify_isolation_plan` with `existingProtectedNames` including `clauseguard-oss` and any other protected repositories/projects.
+3. Abort immediately if either check fails.
